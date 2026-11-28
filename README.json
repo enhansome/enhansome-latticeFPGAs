@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "circuitvalley",
             "repo": "USB_C_Industrial_Camera_FPGA_USB3",
-            "stars": 1174,
+            "stars": 1173,
             "topics": [
               "camera",
               "csi",
@@ -702,7 +702,7 @@
             "open_issues": 8,
             "owner": "wuxx",
             "repo": "icesugar-nano",
-            "stars": 154,
+            "stars": 155,
             "topics": []
           },
           "first_seen": "2026-08-28T21:02:34.186Z"
@@ -783,7 +783,7 @@
             "open_issues": 11,
             "owner": "wuxx",
             "repo": "icesugar",
-            "stars": 464,
+            "stars": 466,
             "topics": []
           },
           "first_seen": "2026-08-28T21:02:34.186Z"
@@ -1351,7 +1351,7 @@
             "open_issues": 33,
             "owner": "greatscottgadgets",
             "repo": "luna",
-            "stars": 1148,
+            "stars": 1149,
             "topics": [
               "fpga",
               "hardware",
@@ -1426,7 +1426,7 @@
             "open_issues": 16,
             "owner": "wuxx",
             "repo": "icesugar-pro",
-            "stars": 227,
+            "stars": 228,
             "topics": []
           },
           "first_seen": "2026-09-22T14:16:25.837Z"
@@ -1872,7 +1872,7 @@
                 "open_issues": 7,
                 "owner": "wuxx",
                 "repo": "Colorlight-FPGA-Projects",
-                "stars": 375,
+                "stars": 376,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:02:34.186Z"
@@ -1929,7 +1929,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:16:34.774Z",
+    "last_updated": "2026-11-28T17:52:36.070Z",
     "original_repository_info": {
       "archived": false,
       "description": ":book: List of FPGA Lattice boards using open tools",
