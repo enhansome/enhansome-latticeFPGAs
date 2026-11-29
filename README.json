@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "circuitvalley",
             "repo": "USB_C_Industrial_Camera_FPGA_USB3",
-            "stars": 1173,
+            "stars": 1174,
             "topics": [
               "camera",
               "csi",
@@ -1372,11 +1372,11 @@
             "id": 973244112,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T13:31:16Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-29T13:58:52Z",
+            "open_issues": 5,
             "owner": "cheyao",
             "repo": "icepi-zero",
-            "stars": 878,
+            "stars": 879,
             "topics": [
               "development-board",
               "ecp5",
@@ -1872,7 +1872,7 @@
                 "open_issues": 7,
                 "owner": "wuxx",
                 "repo": "Colorlight-FPGA-Projects",
-                "stars": 376,
+                "stars": 377,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:02:34.186Z"
@@ -1929,7 +1929,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:52:36.070Z",
+    "last_updated": "2026-11-29T18:24:35.178Z",
     "original_repository_info": {
       "archived": false,
       "description": ":book: List of FPGA Lattice boards using open tools",
