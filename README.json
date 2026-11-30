@@ -73,11 +73,11 @@
             "id": 118316091,
             "language": "Python",
             "license": "0BSD",
-            "last_commit": "2026-11-27T18:05:05Z",
+            "last_commit": "2026-11-30T22:07:29Z",
             "open_issues": 82,
             "owner": "GlasgowEmbedded",
             "repo": "glasgow",
-            "stars": 2246,
+            "stars": 2247,
             "topics": [
               "debugging-tool",
               "fpga",
@@ -507,27 +507,6 @@
       "items": [
         {
           "node_type": "item",
-          "title": "CAT Board",
-          "description": "(GPIO RPi). The CAT Board is a OSH Raspberry Pi HAT with a Lattice iCE40HX FPGA.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The CAT Board is a Raspberry Pi HAT with a Lattice iCE40HX FPGA.",
-            "homepage": null,
-            "id": 43797106,
-            "language": "Jupyter Notebook",
-            "license": null,
-            "last_commit": "2024-02-27T20:25:49Z",
-            "open_issues": 0,
-            "owner": "devbisme",
-            "repo": "CAT-Board",
-            "stars": 64,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T21:02:34.186Z"
-        },
-        {
-          "node_type": "item",
           "title": "DSP ICE",
           "description": ". DSP ICE was developed because other boards didn't have all the features desired. The ultimate goal is to develop an SDR with swappable analog/RF front-ends. (outdated)",
           "children": [],
@@ -542,6 +521,27 @@
             "open_issues": 1,
             "owner": "tvelliott",
             "repo": "dsp_ice",
+            "stars": 65,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T21:02:34.186Z"
+        },
+        {
+          "node_type": "item",
+          "title": "CAT Board",
+          "description": "(GPIO RPi). The CAT Board is a OSH Raspberry Pi HAT with a Lattice iCE40HX FPGA.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The CAT Board is a Raspberry Pi HAT with a Lattice iCE40HX FPGA.",
+            "homepage": null,
+            "id": 43797106,
+            "language": "Jupyter Notebook",
+            "license": null,
+            "last_commit": "2024-02-27T20:25:49Z",
+            "open_issues": 0,
+            "owner": "devbisme",
+            "repo": "CAT-Board",
             "stars": 64,
             "topics": []
           },
@@ -783,7 +783,7 @@
             "open_issues": 11,
             "owner": "wuxx",
             "repo": "icesugar",
-            "stars": 466,
+            "stars": 467,
             "topics": []
           },
           "first_seen": "2026-08-28T21:02:34.186Z"
@@ -1376,7 +1376,7 @@
             "open_issues": 5,
             "owner": "cheyao",
             "repo": "icepi-zero",
-            "stars": 879,
+            "stars": 880,
             "topics": [
               "development-board",
               "ecp5",
@@ -1422,7 +1422,7 @@
             "id": 309937041,
             "language": "Verilog",
             "license": null,
-            "last_commit": "2025-09-16T01:11:43Z",
+            "last_commit": "2026-11-30T09:16:33Z",
             "open_issues": 16,
             "owner": "wuxx",
             "repo": "icesugar-pro",
@@ -1851,7 +1851,7 @@
                 "open_issues": 33,
                 "owner": "q3k",
                 "repo": "chubby75",
-                "stars": 652,
+                "stars": 653,
                 "topics": []
               },
               "first_seen": "2026-09-22T14:16:25.837Z"
@@ -1872,7 +1872,7 @@
                 "open_issues": 7,
                 "owner": "wuxx",
                 "repo": "Colorlight-FPGA-Projects",
-                "stars": 377,
+                "stars": 378,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:02:34.186Z"
@@ -1929,7 +1929,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:24:35.178Z",
+    "last_updated": "2026-11-30T23:01:07.697Z",
     "original_repository_info": {
       "archived": false,
       "description": ":book: List of FPGA Lattice boards using open tools",
