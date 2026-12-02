@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "circuitvalley",
             "repo": "USB_C_Industrial_Camera_FPGA_USB3",
-            "stars": 1174,
+            "stars": 1175,
             "topics": [
               "camera",
               "csi",
@@ -702,7 +702,7 @@
             "open_issues": 8,
             "owner": "wuxx",
             "repo": "icesugar-nano",
-            "stars": 155,
+            "stars": 156,
             "topics": []
           },
           "first_seen": "2026-08-28T21:02:34.186Z"
@@ -945,27 +945,6 @@
         },
         {
           "node_type": "item",
-          "title": "PicoStation3D",
-          "description": ". 3D games console based on RP2040 and iCE40 UP5k (outdated)",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "3D games console based on RP2040 and iCE40 UP5k",
-            "homepage": null,
-            "id": 334993730,
-            "language": "C",
-            "license": "CC0-1.0",
-            "last_commit": "2021-02-14T22:00:33Z",
-            "open_issues": 1,
-            "owner": "Wren6991",
-            "repo": "PicoStation3D",
-            "stars": 50,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T21:02:34.186Z"
-        },
-        {
-          "node_type": "item",
           "title": "lit3rick",
           "description": "open source ultrasound pulse-echo raspberry pi hat shaped.",
           "children": [],
@@ -989,6 +968,27 @@
               "ultrasound-imaging",
               "up5k"
             ]
+          },
+          "first_seen": "2026-08-28T21:02:34.186Z"
+        },
+        {
+          "node_type": "item",
+          "title": "PicoStation3D",
+          "description": ". 3D games console based on RP2040 and iCE40 UP5k (outdated)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "3D games console based on RP2040 and iCE40 UP5k",
+            "homepage": null,
+            "id": 334993730,
+            "language": "C",
+            "license": "CC0-1.0",
+            "last_commit": "2021-02-14T22:00:33Z",
+            "open_issues": 1,
+            "owner": "Wren6991",
+            "repo": "PicoStation3D",
+            "stars": 49,
+            "topics": []
           },
           "first_seen": "2026-08-28T21:02:34.186Z"
         },
@@ -1351,7 +1351,7 @@
             "open_issues": 33,
             "owner": "greatscottgadgets",
             "repo": "luna",
-            "stars": 1149,
+            "stars": 1150,
             "topics": [
               "fpga",
               "hardware",
@@ -1376,7 +1376,7 @@
             "open_issues": 5,
             "owner": "cheyao",
             "repo": "icepi-zero",
-            "stars": 880,
+            "stars": 882,
             "topics": [
               "development-board",
               "ecp5",
@@ -1422,11 +1422,11 @@
             "id": 309937041,
             "language": "Verilog",
             "license": null,
-            "last_commit": "2026-11-30T09:16:33Z",
+            "last_commit": "2026-12-02T03:25:12Z",
             "open_issues": 16,
             "owner": "wuxx",
             "repo": "icesugar-pro",
-            "stars": 228,
+            "stars": 229,
             "topics": []
           },
           "first_seen": "2026-09-22T14:16:25.837Z"
@@ -1929,7 +1929,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:01:07.697Z",
+    "last_updated": "2026-12-02T07:25:07.178Z",
     "original_repository_info": {
       "archived": false,
       "description": ":book: List of FPGA Lattice boards using open tools",
